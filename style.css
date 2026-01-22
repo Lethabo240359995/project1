@@ -183,3 +183,76 @@ body.quiz-page {
     min-height: 100vh;
     color: #fff; /* ensures text is readable on gradient */
 }
+/* ================= RESPONSIVE ADD-ON ================= */
+
+/* Make forms and main sections fluid */
+form, main {
+    max-width: 100%;
+    width: 90%;
+    margin: 20px auto;
+}
+
+/* Prevent horizontal scroll */
+body {
+    overflow-x: hidden;
+}
+
+/* Tablets (≤ 768px) */
+@media (max-width: 768px) {
+    header {
+        flex-wrap: wrap;
+        padding: 15px 20px;
+        text-align: center;
+    }
+
+    header .welcome {
+        width: 100%;
+        justify-content: center;
+        font-size: 24px;
+    }
+
+    header .top-right {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* Mobile Phones (≤ 480px) */
+@media (max-width: 480px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    header .welcome {
+        font-size: 20px;
+    }
+
+    input, textarea, button {
+        font-size: 14px;
+    }
+
+    .languages button,
+    .scores button {
+        width: 100%;
+        max-width: 260px;
+    }
+
+    .avatar {
+        width: 35px;
+        height: 35px;
+    }
+
+    .free-badge {
+        font-size: 1rem;
+        padding: 8px;
+    }
+}
+
+/* Laptops & Desktops (≥ 769px) */
+@media (min-width: 769px) {
+    .container {
+        max-width: 550px;
+        margin: 0 auto;
+    }
+}
