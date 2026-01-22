@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 id="quizTitle"></h2>
+
+<label>Number of Questions (20–30)</label>
+<input type="number" min="20" max="30" id="qNum" value="20">
+
+<!-- Start Quiz button -->
+<button class="start-btn" onclick="loadQuiz()">Start Quiz</button>
+
+<div id="quizArea"></div>
+
+<!-- Back to Dashboard button -->
+<button class="back-btn" onclick="location.href='dashboard.html'">Back to Dashboard</button>
+
+<script src="app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Dashboard</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<header>
+		<div class="welcome">Welcome to ProgQuiz</div>
+		<div class="top-right">
+			<img id="avatar" class="avatar">
+			<span id="userData"></span>
+			<button onclick="logout()">Logout</button>
+		</div>
+	</header>
+	<main>
+		<div class="languages">
+			<button onclick="goToQuiz('HTML')">HTML</button>
+			<button onclick="goToQuiz('CSS')">CSS</button>
+			<button onclick="goToQuiz('JavaScript')">JavaScript</button>
+			<button onclick="goToQuiz('Java')">Java</button>
+			<button onclick="goToQuiz('Python')">Python</button>
+		</div>
+		<div class="scores">
+			<button onclick="viewScoreboard()">📊 Scoreboard</button>
+			<button onclick="weeklyScore()">Your Weekly Score</button>
+			<div id="scoreOutput"></div>
+		</div>
+	</main>
+	<script src="app.js"></script>
+</body>
+</html>

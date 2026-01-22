@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin | ProgQuiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Admin Panel</h2>
+
+<!-- Admin Login Box -->
+<div id="adminLoginBox">
+  <input type="password" id="adminPass" placeholder="Admin Password">
+  <button id="adminLoginBtn">Login</button>
+</div>
+
+<!-- Admin Panel (hidden until login) -->
+<div id="adminPanel" style="display:none;">
+  <h3>Upload Quiz Questions</h3>
+
+  <label>Select Language:</label>
+  <select id="language">
+    <option>HTML</option>
+    <option>CSS</option>
+    <option>JavaScript</option>
+    <option>Java</option>
+    <option>Python</option>
+  </select>
+
+  <textarea id="questionInput" placeholder='Paste questions JSON here'></textarea>
+
+  <button id="uploadBtn">Upload Questions</button>
+  <button id="logoutBtn">Logout</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
